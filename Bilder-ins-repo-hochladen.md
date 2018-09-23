@@ -2,7 +2,7 @@
 
 1. * Von der [repo-Hauptseite (github.com/meisl/hafis)](https://github.com/meisl/hafis)
      bis zum gewünschten Zielordner durchklicken (sh. [Im repo navigieren](https://github.com/meisl/hafis/wiki/Im-repo-navigieren)).
-   * In diesem Bsp. ist das [`hafis/MyWebsite/Bilder/Aktuell`](https://github.com/meisl/hafis/MyWebsite/Bilder/Aktuell)
+   * In diesem Bsp. ist das [`hafis/MyWebsite/Bilder/Aktuell`](https://github.com/meisl/hafis/blob/master/MyWebsite/Bilder/Aktuell)
    * Dort auf `Upload files` klicken
    * ![screenshot1](https://github.com/meisl/hafis/blob/master/i/Bilder-hochladen1.jpg)
 2. * Bilder per Drag'n'drop auf das Browserfenster ziehen
