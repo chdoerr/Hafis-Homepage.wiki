@@ -1,4 +1,20 @@
 ## Beispiel: Bilder für den Bereich "Aktuell" hochladen ##
 
-1. Durchklicken bis [`MyWebsite/Bilder/Aktuell`](https://github.com/meisl/hafis/MyWebsite/Bilder/Aktuell)
-2. Dort auf `Upload files` klicken
+1. * Durchklicken bis [`MyWebsite/Bilder/Aktuell`](https://github.com/meisl/hafis/MyWebsite/Bilder/Aktuell)
+   * Dort auf `Upload files` klicken
+   * ![screenshot1](https://github.com/meisl/hafis/blob/master/i/Bilder-hochladen1.jpg)
+2. * Bilder per Drag'n'drop auf das Browserfenster ziehen
+   * **oder** `choose your files` klicken und Bilder im Dateidialog auswählen
+   * Tipp: `Strg` gedrückt halten und mit mehreren Klicks Dateien auswählen - so wählt man mehrere auf einmal aus
+   * oder einfach Vorgang wiederholen um mehrere (Bild-)Dateien zusammen hochzuladen
+   * ![screenshot2](https://github.com/meisl/hafis/blob/master/i/Bilder-hochladen2.jpg)
+3. * Die ausgewählten Dateien werden zu github übertragen (sind aber noch nicht final im repo!)
+   * Liste mit Dateien, die ins repo sollen überprüfen (ggf. mit dem `X` rechts aus der Liste entfernen)
+   * Kurzen Kommentar unter "Commit changes" schreiben:
+     - `+` steht für "ich füge etwas hinzu" (`-` hieße "ich lösche" und `*` "ich ändere")
+     - `#4, #5:` betroffene Issues referenzieren (hier: [#4 Mehr Bilder!](https://github.com/meisl/hafis/issues/4) und [#5 Verbessere Aktuell](https://github.com/meisl/hafis/issues/5))
+   * danach: kurz & kompakt *worum* es sich genau handelt (hier: "Bilder vom Schyren-Cup 2017 und 2018")
+     - unter 50 Zeichen ist ideal, aber 60 gehen schon auch noch (*nicht* selber zählen - github meckert dann schon)
+     - wenn nötig mehr Beschreibung in das Feld darunter ("Add an optional extended description...")
+   * Wenn alles passt: Klick auf den grünen `Commit changes` button.
+   * ![screenshot3](https://github.com/meisl/hafis/blob/master/i/Bilder-hochladen3.jpg)
