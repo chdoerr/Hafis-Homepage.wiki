@@ -1,6 +1,6 @@
 ## Beispiel: Bilder für den Bereich "Aktuell" hochladen ##
 
-1. * Von der [repo-Hauptseite (github.com/meisl/hafis)](https://github.com/meisl/hafis) aus
+1. * Von der [repo-Hauptseite (github.com/meisl/hafis)](https://github.com/meisl/hafis)
      bis zum gewünschten Zielordner durchklicken (sh. [Im repo navigieren](https://github.com/meisl/hafis/wiki/Im-repo-navigieren)).
    * In diesem Bsp. ist das [`hafis/MyWebsite/Bilder/Aktuell`](https://github.com/meisl/hafis/MyWebsite/Bilder/Aktuell)
    * Dort auf `Upload files` klicken
