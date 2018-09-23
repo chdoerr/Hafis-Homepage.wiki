@@ -1,6 +1,8 @@
 ## Beispiel: Bilder für den Bereich "Aktuell" hochladen ##
 
-1. * Durchklicken bis [`MyWebsite/Bilder/Aktuell`](https://github.com/meisl/hafis/MyWebsite/Bilder/Aktuell)
+1. * Von der [repo-Hauptseite (github.com/meisl/hafis)](https://github.com/meisl/hafis) aus
+     bis zum gewünschten Zielordner durchklicken.
+   * In diesem Bsp. ist das [`hafis/MyWebsite/Bilder/Aktuell`](https://github.com/meisl/hafis/MyWebsite/Bilder/Aktuell)
    * Dort auf `Upload files` klicken
    * ![screenshot1](https://github.com/meisl/hafis/blob/master/i/Bilder-hochladen1.jpg)
 2. * Bilder per Drag'n'drop auf das Browserfenster ziehen
