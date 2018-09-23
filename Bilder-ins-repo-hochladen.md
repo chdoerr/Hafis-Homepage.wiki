@@ -14,7 +14,15 @@
      - `+` steht für "ich füge etwas hinzu" (`-` hieße "ich lösche" und `*` "ich ändere")
      - `#4, #5:` betroffene Issues referenzieren (hier: [#4 Mehr Bilder!](https://github.com/meisl/hafis/issues/4) und [#5 Verbessere Aktuell](https://github.com/meisl/hafis/issues/5))
    * danach: kurz & kompakt *worum* es sich genau handelt (hier: "Bilder vom Schyren-Cup 2017 und 2018")
-     - unter 50 Zeichen ist ideal, aber 60 gehen schon auch noch (*nicht* selber zählen - github meckert dann schon)
-     - wenn nötig mehr Beschreibung in das Feld darunter ("Add an optional extended description...")
+     - Unter 50 Zeichen ist ideal, aber 60 gehen schon auch noch.
+       *Nicht* selber zählen - github meckert dann schon (sh. ganz unten)
+     - Falls nötig mehr Beschreibung in das Feld darunter ("Add an optional extended description...")
    * Wenn alles passt: Klick auf den grünen `Commit changes` button.
    * ![screenshot3](https://github.com/meisl/hafis/blob/master/i/Bilder-hochladen3.jpg)
+
+Das war's.
+
+---
+
+### Anhang: "Kurz = gut" ###
+![screenshot4](https://github.com/meisl/hafis/blob/master/i/Bilder-hochladen4.jpg)
