@@ -5,7 +5,7 @@
 * `Bild Auf`/`Bild Ab`: Im Browser seitenweise nach oben/unten scrollen
 * `F11`: Browserinhalt im Vollbild anzeigen (nochmal `F11` für zurück)
 * `F12`: im Browser die Interna der Webseite untersuchen & manipulieren (Achtung: krasser Nerdkram).
-  Nochmal `F12` oder das `X` (Chrome) / `_` (Firefox) rechts oben für zurück.
+  Nochmal `F12` oder Klick auf das `X` (Chrome) / `_` (Firefox) rechts oben für zurück.
 
 * `Strg`+Pfeiltaste links/rechts: Textcursor wortweise verschieben
 
