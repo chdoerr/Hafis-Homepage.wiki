@@ -6,6 +6,7 @@
    * Dort auf `Upload files` klicken
    * ![screenshot1](https://github.com/meisl/hafis/blob/master/i/Bilder-hochladen1.jpg)
 2. * Bilder per Drag'n'drop auf das Browserfenster ziehen
+   * **oder** Copy'n'Paste: mit `Strg`+`C` in Windows kopieren, dann im Browserfenster mit `Strg-V` einfügen
    * **oder** `choose your files` klicken und Bilder im Dateidialog auswählen
    * Tipp: `Strg` gedrückt halten und mit mehreren Klicks Dateien auswählen - so wählt man mehrere auf einmal aus
    * oder einfach Vorgang wiederholen um mehrere (Bild-)Dateien zusammen hochzuladen
