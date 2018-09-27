@@ -2,6 +2,7 @@
 * Basics:
   Grundlegende Aktionen in Windows
   - [Tolle Tricks mit Tastatur und Maus](https://github.com/meisl/hafis/wiki/Tolle-Tricks-mit-Tastatur-und-Maus)
+  - TODO: Was ist der Windows-Explorer?
   - [Was ist ein Dateidialog?](https://github.com/meisl/hafis/wiki/Was-ist-ein-Dateidialog%3F)
 * Arbeiten mit github
   - [Im repo navigieren](https://github.com/meisl/hafis/wiki/Im-repo-navigieren)
