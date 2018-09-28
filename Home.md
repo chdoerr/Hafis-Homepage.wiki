@@ -8,3 +8,4 @@
   - [Im repo navigieren](https://github.com/meisl/hafis/wiki/Im-repo-navigieren)
   - [Bilder ins repo hochladen ("committen")](https://github.com/meisl/hafis/wiki/Bilder-ins-repo-hochladen-("committen"))
   - TODO: Aktuellen Stand als .zip herunterladen und lokal entpacken
+  - [.md-Datei im repo erstellen/bearbeiten](https://github.com/meisl/hafis/wiki/.md-Datei-im-repo-erstellen-bearbeiten)
