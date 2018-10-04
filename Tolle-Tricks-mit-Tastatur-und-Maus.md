@@ -1,3 +1,9 @@
+* `Win`+`D`: Desktop anzeigen (= alle Fenster klein machen)
+* `Win`+`R`: Programm per Namen starten
+  - `calc`: Taschenrechner
+  - `notepad`: Windows-Texteditor
+  - `snippingtool`: Screenshots machen
+  - ~`diskmgmt.msc`: Partitionen auf der Festplatte erstellen/löschen~
 * `Strg` + Mausrad: Inhalt vom Browserfenster zoomen
 * `Strg`+`F`: Im Inhalt vom Browserfenster nach Text suchen
 * `Pos1`: Im Browser zum Seitenanfang scrollen
