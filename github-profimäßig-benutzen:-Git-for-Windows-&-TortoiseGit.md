@@ -19,6 +19,15 @@
    * Test: `git push --all --progress "origin"`
 
 5. [TortoiseGit](https://tortoisegit.org/download) installieren (bringt putty und pageant mit)
+   * Am Ende des Setups `Run first start wizard` (default)
+     - Im `Authentication and credential store`: Klick auf `Generate PuTTY key pair`
+     - RSA **4096** bits
+     - `Generate`
+     - `Key comment`: z.B. `meisl@keiko` (Kurzname@Computername)
+     - `Key passphrase`: schön lang, ruhig ein ganzer Satz.
+     - `Save private key`: im `%HOME%` Verzeichnis neuer Ordner `.ssh`, darin `id_rsa.ppk` (`.ppk` **unbedingt** dazuschreiben)
+     - *Öffentlichen* Schlüssel zum github-Account hinzufügen:
+       * Text aus dem Feld `Public key for pasting into OpenSSH authorized_keys file:` kopieren
    * Schlüssel ins PPK-Format konvertieren:
      - `touch ~/.ssh/id_rsa.ppk` (später praktisch im Dateidialog)
      - `puttygen ~/.ssh/id_rsa` und passphrase eingeben
