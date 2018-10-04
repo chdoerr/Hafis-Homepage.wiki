@@ -27,7 +27,12 @@
      - `Key passphrase`: schön lang, ruhig ein ganzer Satz.
      - `Save private key`: im `%HOME%` Verzeichnis neuer Ordner `.ssh`, darin `id_rsa.ppk` (`.ppk` **unbedingt** dazuschreiben)
      - *Öffentlichen* Schlüssel zum github-Account hinzufügen:
-       * Text aus dem Feld `Public key for pasting into OpenSSH authorized_keys file:` kopieren
+       * Text aus dem Feld `Public key for pasting into OpenSSH authorized_keys file:` kopieren (rechte Maustaste | `Alles kopieren`)
+     - Empfohlen: `pageant` -> Autostart
+       * in git-bash: `which pageant` -> `/c/Program Files/TortoiseGit/bin/pageant`
+       * Verknüpfung davon erzeugen
+       * In Eigenschaften der Verknüpfung | `Ziel`: ` %USERPROFILE%\.ssh\id_rsa.ppk` hinzufügen
+       * Verknüpfung nach Autostart verschieben (Windows `Start`-Button | `Alle Programme` | `Autostart` | Rechtsklick: `Öffnen` oder `Öffnen - Alle Benutzer`
    * Schlüssel ins PPK-Format konvertieren:
      - `touch ~/.ssh/id_rsa.ppk` (später praktisch im Dateidialog)
      - `puttygen ~/.ssh/id_rsa` und passphrase eingeben
@@ -35,3 +40,4 @@
      - `Save private key` als `id_rsa.ppk` (<- unbedingt `.ppk` mit dranschreiben)
      - `pageant`: `Add key`
      - Empfohlen: `pageant` -> Autostart
+       
