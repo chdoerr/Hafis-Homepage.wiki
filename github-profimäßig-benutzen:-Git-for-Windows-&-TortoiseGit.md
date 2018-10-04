@@ -11,5 +11,18 @@
 4. SSH-Schlüssel mit github-Account verbinden:
    * in (github.com](https://github.com) einloggen
    * Bei den [eigenen Einstellungen zu `SSH and GPG keys`](https://github.com/settings/keys) (<- oder einfach da klicken)
-   * Klick auf `New SSH key`
-4. [TortoiseGit](https://tortoisegit.org/download) installieren (bringt putty und pageant mit)
+   * Klick auf `New SSH key`:
+     ![add-SSH-key-to-github1](/i/wiki/add-SSH-key-to-github1.png)
+   * Titel vergeben, den ***öffentlichen*** Schlüssel (`~/.ssh/id_rsa.pub`) einfügen und Klick auf `Add SSH key`
+     ![add-SSH-key-to-github2](/i/wiki/add-SSH-key-to-github2.png)
+   * Test: `git clone git@github.com:meisl/hafis.git hafis-test`
+   * Test: `git push --all --progress "origin"`
+
+5. [TortoiseGit](https://tortoisegit.org/download) installieren (bringt putty und pageant mit)
+   * Schlüssel ins PPK-Format konvertieren:
+     - `touch ~/.ssh/id_rsa.ppk` (später praktisch im Dateidialog)
+     - `puttygen ~/.ssh/id_rsa` und passphrase eingeben
+     - `Key comment` ändern auf "foo@bar"
+     - `Save private key` als `id_rsa.ppk` (<- unbedingt `.ppk` mit dranschreiben)
+     - `pageant`: `Add key`
+     - Empfohlen: `pageant` -> Autostart
