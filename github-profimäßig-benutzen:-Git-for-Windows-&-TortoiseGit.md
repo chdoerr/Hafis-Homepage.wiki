@@ -9,8 +9,8 @@
      * SSH-Agent starten: `eval $(ssh-agent -s)`
      * privaten Schlüssel dem SSH-Agenten bekanntmachen: `ssh-add ~/.ssh/id_rsa`
 4. SSH-Schlüssel mit github-Account verbinden:
-   * in (github.com](https://github.com) einloggen
-   * Bei den [eigenen Einstellungen zu `SSH and GPG keys`](https://github.com/settings/keys) (<- oder einfach da klicken)
+   * in [github.com](https://github.com) einloggen
+   * Bei den [eigenen Einstellungen: `SSH and GPG keys`](https://github.com/settings/keys) (<- oder einfach da klicken)
    * Klick auf `New SSH key`:
      ![add-SSH-key-to-github1](/i/wiki/add-SSH-key-to-github1.png)
    * Titel vergeben, den ***öffentlichen*** Schlüssel (`~/.ssh/id_rsa.pub`) einfügen und Klick auf `Add SSH key`
