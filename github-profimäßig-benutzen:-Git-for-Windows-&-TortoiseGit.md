@@ -1,5 +1,5 @@
 1. Vernünftiger Texteditor: [Notepad++](https://notepad-plus-plus.org/download). Den mag git-for-windows besonders gern
-2. (git for windows](https://gitforwindows.org) installieren
+2. [git for windows](https://gitforwindows.org) installieren
    - In diesem screen Notepad++ auswählen:
      ![git-for-win_install1](/i/wiki/git-for-win_install1.png)
 3. SSH-Schlüssel erzeugen (sh. https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent):
