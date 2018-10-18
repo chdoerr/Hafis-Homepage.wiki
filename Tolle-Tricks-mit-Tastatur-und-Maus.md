@@ -1,9 +1,11 @@
+`Win`: ![Windows-Logo-Taste](https://github.com/meisl/hafis/raw/master/i/wiki/Windows-Logo-Taste.png)
 * `Win`+`D`: Desktop anzeigen (= alle Fenster klein machen)
 * `Win`+`R`: Programm per Namen starten
   - `calc`: Taschenrechner
   - `notepad`: Windows-Texteditor
   - `snippingtool`: Screenshots machen
   - ~`diskmgmt.msc`: Partitionen auf der Festplatte erstellen/löschen~
+* mehr Kombinationen mit `Win`: https://www.techrepublic.com/blog/windows-and-office/the-complete-list-of-windows-logo-keyboard-shortcuts/
 * `Strg` + Mausrad: Inhalt vom Browserfenster zoomen
 * `Strg`+`F`: Im Inhalt vom Browserfenster nach Text suchen
 * `Pos1`: Im Browser zum Seitenanfang scrollen
