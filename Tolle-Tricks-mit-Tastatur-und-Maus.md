@@ -1,12 +1,18 @@
-`Win`: ![Windows-Logo-Taste](https://github.com/meisl/hafis/raw/master/i/wiki/Windows-Logo-Taste.png)
+`Win`: die Taste mit dem Windows Logo: ![Windows-Logo-Taste](https://github.com/meisl/hafis/raw/master/i/wiki/Windows-Logo-Taste.png)
 * `Win`+`D`: Desktop anzeigen (= alle Fenster klein machen)
 * `Win`+`R`: Programm per Namen starten
   - `calc`: Taschenrechner
-  - `notepad`: Windows-Texteditor
+  - `notepad`: Windows-Texteditor (reiner Text, ohne jede Formatierung, Dateiendung `.txt`)
   - `snippingtool`: Screenshots machen
   - ~`diskmgmt.msc`: Partitionen auf der Festplatte erstellen/löschen~
 * mehr Kombinationen mit `Win`: https://www.techrepublic.com/blog/windows-and-office/the-complete-list-of-windows-logo-keyboard-shortcuts/
-* `Strg` + Mausrad: Inhalt vom Browserfenster zoomen
+* `Strg` + `C`: Kopieren (in die Zwischenablage hinein)
+* `Strg` + `V`: Einfügen (aus der Zwischenablage heraus)
+* Mausrad: Fensterinhalt vertikal scrollen
+* `Shift` + Mausrad: kommt auf's Programm an
+  - z.B. Gimp, TortoiseGit-Diff: Fensterinhalt *horizontal* scrollen
+  - z.B. Firefox: vorwärts/rückwärts in der History
+* `Strg` + Mausrad: Fensterinhalt zoomen (funktioniert im Browser und auch in Gimp)
 * `Strg`+`F`: Im Inhalt vom Browserfenster nach Text suchen
 * `Pos1`: Im Browser zum Seitenanfang scrollen
 * `Ende`: Im Browser zum Seitenende scrollen
