@@ -24,4 +24,3 @@
     * Details Pinsel: Größe / Härte
     * Details Füllen: mit Vordergrundfarbe / Hintergrundfarbe / mit Alpha=0 (löschen)
     * Details Ebenen: umordnen / neue Ebene / Ebene löschen / Alphakanal hinzufügen
-    * 
