@@ -10,3 +10,18 @@
   - [.md-Datei im repo erstellen/bearbeiten](./.md-Datei-im-repo-erstellen-bearbeiten)
   - TODO: Aktuellen Stand als .zip herunterladen und lokal entpacken
   - TODO: [Issues explizit AUSblenden](./Issues-explizit-AUSblenden)
+* TODO: Gimp
+  - Übersicht UI (User Interface): Arbeitsbereich / Offenen Dateien / Werkzeuge / Werkzeugeinstellungen / Info (rechts oben) / Ebenenansicht
+  - Grundlegende Konzepte: Ebenen(-Gruppen) / *aktive* Ebene / Ebenen*sichtbarkeit* / Auswahl / "Vereinigung" vs. "aktive Ebene"
+  - Timetravel: das Journal (Rückgängig/Wiederholen)
+  - Erste Schritte: Bilddatei öffnen / Ebenen(-Gruppen) ein-/ausblenden / Zoomen / Im Arbeitsbereich navigieren
+  - Einfache Aktionen:
+    * grundlegende Werkzeuge: Lupe / Verschieben / Auswahl (Rechteck, Oval, Lasso, Zauberstift, [nach Farbe]) / Farbpipette / Pinsel / Füllen
+    * Details Lupe
+    * Details Verschieben
+    * Details Auswahl: Modi (neu/+/-/Schnitt) / Korrektur&Verschieben / Ecke-zu-Ecke vs. Aus-der-Mitte
+    * Details Farbpipette: Vordergrund- vs Hintergrundfarbe / Farben inspizieren / auswählen / Palette
+    * Details Pinsel: Größe / Härte
+    * Details Füllen: mit Vordergrundfarbe / Hintergrundfarbe / mit Alpha=0 (löschen)
+    * Details Ebenen: umordnen / neue Ebene / Ebene löschen / Alphakanal hinzufügen
+    * 
