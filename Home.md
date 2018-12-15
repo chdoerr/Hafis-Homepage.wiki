@@ -13,8 +13,8 @@
 * TODO: Gimp
   - Übersicht UI (User Interface): Arbeitsbereich / Offenen Dateien / Werkzeuge / Werkzeugeinstellungen / Info (rechts oben) / Ebenenansicht
   - Grundlegende Konzepte: Ebenen(-Gruppen) / *aktive* Ebene / Ebenen*sichtbarkeit* / Auswahl / "Vereinigung" vs. "aktive Ebene"
-  - Timetravel: das Journal (Rückgängig/Wiederholen)
   - Erste Schritte: Bilddatei öffnen / Ebenen(-Gruppen) ein-/ausblenden / Zoomen / Im Arbeitsbereich navigieren
+  - Timetravel: das Journal (Rückgängig/Wiederholen)
   - Einfache Aktionen:
     * grundlegende Werkzeuge: Lupe / Verschieben / Auswahl (Rechteck, Oval, Lasso, Zauberstift, [nach Farbe]) / Farbpipette / Pinsel / Füllen
     * Details Lupe
