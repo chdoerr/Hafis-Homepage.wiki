@@ -1,5 +1,5 @@
 ### Willkommen im Hafis Wiki! ###
-* Basics:
+* Basics
   - [Tolle Tricks mit Tastatur und Maus](./Tolle-Tricks-mit-Tastatur-und-Maus)
   - TODO: Was ist der Windows-Explorer?
   - [Was ist ein Dateidialog?](./Was-ist-ein-Dateidialog%3F)
