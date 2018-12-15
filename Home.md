@@ -1,9 +1,11 @@
 ### Willkommen im Hafis Wiki! ###
 * Basics:
-  Grundlegende Aktionen in Windows
   - [Tolle Tricks mit Tastatur und Maus](./Tolle-Tricks-mit-Tastatur-und-Maus)
   - TODO: Was ist der Windows-Explorer?
   - [Was ist ein Dateidialog?](./Was-ist-ein-Dateidialog%3F)
+  - TODO: Bits, Bytes & Kilo/Mega/Giga - wie man Information "wiegt"
+  - TODO: Reinen Text aus Word in `.txt`-Datei speichern
+  - TODO: Seitenränder in Word
 * Arbeiten mit github
   - [Im repo navigieren](./Im-repo-navigieren)
   - [Bilder ins repo hochladen ("committen")](./Bilder-ins-repo-hochladen-("committen"))
