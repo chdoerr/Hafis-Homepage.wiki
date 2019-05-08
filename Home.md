@@ -10,7 +10,8 @@
   - [Im repo navigieren](./Im-repo-navigieren)
   - [Bilder ins repo hochladen ("committen")](./Bilder-ins-repo-hochladen-("committen"))
   - [Was ist Markdown (.md)?](./Was-ist-Markdown-%28.md%29%3F)
-  - [.md-Datei im repo erstellen](./.md-Datei-im-repo-erstellen-bearbeiten)
+  - [.md-Datei im repo erstellen](./.md-Datei-im-repo-erstellen)
+  - [.md-Datei im repo bearbeiten](./.md-Datei-im-repo-bearbeiten)
   - TODO: Aktuellen Stand als .zip herunterladen und lokal entpacken
   - TODO: [Issues explizit AUSblenden](./Issues-explizit-AUSblenden)
 * TODO: Gimp
