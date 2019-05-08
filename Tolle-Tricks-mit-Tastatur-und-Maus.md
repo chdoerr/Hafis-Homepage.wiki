@@ -1,4 +1,4 @@
-`Win`: die Taste mit dem Windows Logo: ![Windows-Logo-Taste](https://github.com/meisl/hafis/raw/master/i/wiki/Windows-Logo-Taste.png)
+`Win`: die Taste mit dem Windows Logo: ![Windows-Logo-Taste]./i/Windows-Logo-Taste.png)
 * `Win`+`D`: Desktop anzeigen (= alle Fenster klein machen)
 * `Win`+`R`: Programm per Namen starten
   - `calc`: Taschenrechner
