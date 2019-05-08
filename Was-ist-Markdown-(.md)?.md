@@ -7,5 +7,9 @@ Insbesondere gibt es grundlegende Textformatierung wie *kursiv*, **fett**, div. 
 **Vorteile** von `.md`-Dateien:
 * Man kann sie direkt im Browser lesen
 * Als Collaborator kann man sie direkt im Browser bearbeiten
-* `.md`-Dateien mit dem *speziellen Namen `README.md`* werden beim [Navigieren durchs repo](https://github.com/meisl/hafis/wiki/Im-repo-navigieren) automatisch unter der Liste mit Ordnern und Dateien angezeigt
+* `.md`-Dateien mit dem *speziellen Namen `README.md`* werden beim [Navigieren durchs repo](./Im-repo-navigieren) automatisch unter der Liste mit Ordnern und Dateien angezeigt
 * `.md`-Dateien sind reine Textdateien, daher funktioniert "diff" [TODO: Wiki/Was ist diff?]
+
+**Weiterlesen:**
+* [".md Dateien im repo erstellen"](./.md-Dateien-im-repo-erstellen.md)
+* [".md Dateien im repo bearbeiten"](./.md-Dateien-im-repo-bearbeiten.md)
