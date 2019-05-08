@@ -11,5 +11,5 @@ Insbesondere gibt es grundlegende Textformatierung wie *kursiv*, **fett**, div. 
 * `.md`-Dateien sind reine Textdateien, daher funktioniert "diff" [TODO: Wiki/Was ist diff?]
 
 **Weiterlesen:**
-* [".md Dateien im repo erstellen"](./.md-Dateien-im-repo-erstellen)
-* [".md Dateien im repo bearbeiten"](./.md-Dateien-im-repo-bearbeiten)
+* [".md Datei im repo erstellen"](./.md-Datei-im-repo-erstellen)
+* [".md Datei im repo bearbeiten"](./.md-Datei-im-repo-bearbeiten)
