@@ -1,4 +1,4 @@
-*Also, da stelle ma uns ma janz dumm...*
+*Also, da stelle mer uns ma janz dumm...*
 
 Nein, im Ernst:
 
