@@ -1,9 +1,21 @@
-`Win`: die Taste mit dem Windows Logo: ![Windows-Logo-Taste]./i/Windows-Logo-Taste.png)
+`Win`: die Taste mit dem Windows Logo: ![Windows-Logo-Taste](./i/Windows-Logo-Taste.png)
+
+`Strg`: steht für "Steuerung" (engl. "Control"/`Ctrl`), NICHT "String"
+
+`Shift`: die Umstelltaste (um Großbuchstaben zu erhalten). Die *Hoch*stelltaste dagegen ist die Taste darüber (um *permanent* Großbuchstaben zu erhalten) und heißt auf Englisch `Caps-Lock` ("Caps" für "capital letters").
+
+`Space`: die Leertaste
+
+`Alt`: die Taste *links* neben `Space`, steht für "Alternate"
+
+`Alt Gr`: die Taste *rechts* neben `Space`, steht für "Alternate Greek"
+
+
 * `Win`+`D`: Desktop anzeigen (= alle Fenster klein machen)
 * `Win`+`R`: Programm per Namen starten
   - `calc`: Taschenrechner
   - `notepad`: Windows-Texteditor (reiner Text, ohne jede Formatierung, Dateiendung `.txt`)
-  - `snippingtool`: Screenshots machen
+  - `snippingtool`: [Screenshots machen](./Screenshots-%28Bildschirmphotos%29-machen)
   - ~`diskmgmt.msc`: Partitionen auf der Festplatte erstellen/löschen~
 * mehr Kombinationen mit `Win`: https://www.techrepublic.com/blog/windows-and-office/the-complete-list-of-windows-logo-keyboard-shortcuts/
 * `Strg` + `C`: Kopieren (in die Zwischenablage hinein)
