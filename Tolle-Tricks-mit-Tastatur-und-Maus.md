@@ -1,14 +1,24 @@
-`Win`: die Taste mit dem Windows Logo: ![Windows-Logo-Taste](./i/Windows-Logo-Taste.png)
+`Win`: die Taste mit dem Windows Logo: ![Windows-Logo-Taste](./i/Taste-Win.png)
 
-`Strg`: steht für "Steuerung" (engl. "Control"/`Ctrl`), NICHT "String"
+`Strg`: steht für "Steuerung" (engl. "Control"/`Ctrl`), NICHT "String": ![Strg-Taste](./i/Taste-Strg.png)
 
-`Shift`: die Umstelltaste (um Großbuchstaben zu erhalten). Die *Hoch*stelltaste dagegen ist die Taste darüber (um *permanent* Großbuchstaben zu erhalten) und heißt auf Englisch `Caps-Lock` ("Caps" für "capital letters").
+`Shift`: die Umstelltaste (um Großbuchstaben zu erhalten): ![Shift-Taste](./i/Taste-Shift.png)
 
-`Space`: die Leertaste
+`Caps-Lock`: ![Caps-Lock-Taste](./i/Taste-Caps-Lock.png) die *Hoch*stelltaste dagegen ist die Taste über `Shift` (um *permanent* Großbuchstaben zu erhalten). "Caps" steht für "capital letters".
 
-`Alt`: die Taste *links* neben `Space`, steht für "Alternate"
+`Tab`: Tabulatortaste: ![Tabulatortaste](./i/Taste-Tab.png)
 
-`Alt Gr`: die Taste *rechts* neben `Space`, steht für "Alternate Greek"
+`Space`: die Leertaste: ![Leertaste](./i/Taste-Space.png)
+
+`Alt`: die Taste *links* neben `Space`, steht für "Alternate": ![Alt-Taste](./i/Taste-Alt.png)
+
+`Alt Gr`: die Taste *rechts* neben `Space`, steht für "Alternate Greek": ![Alt-Gr-Taste](./i/Taste-Alt-Gr.png)
+
+Pfeiltasten: ![Pfeiltasten](./i/Taste-Pfeiltasten.png)
+
+`Bild Auf`: ![Bild Auf](./i/Taste-Bild-auf.png)
+
+`Bild Ab`: ![Bild Ab](./i/Taste-Bild-ab.png)
 
 
 * `Win`+`D`: Desktop anzeigen (= alle Fenster klein machen)
