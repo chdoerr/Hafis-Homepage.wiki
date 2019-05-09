@@ -17,3 +17,7 @@ Es gibt viele Möglichkeiten einen screenshot (Bildschirmphoto) zu machen.
      - Oder einfach normal mit Maus und Taskleiste
   4. Fotografieren: `Strg`+`F11`
   5. Das Foto erscheint in IrfanView:
+  6. Das Bild speichern:
+     a) `S` drücken oder über `Datei` | `Speichern unter` (engl.: `File` | `Save as`) - erscheint ein Dateidialog
+     b) Zielverzeichnis auswählen und Dateinamen eingeben, letzteres *ohne* Endung wie `.png` oder `.jpg` oder `.tif`
+     c) Dateityp (Bildformat) wählen: kommt auf den Verwendungszweck an. Im Zweifel lieber verlustfrei, d.h. `PNG - Portable Network Graphics` auswählen.
