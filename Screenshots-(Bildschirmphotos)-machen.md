@@ -1,6 +1,9 @@
-* in **Windows** eingebaut: `Win`+`R`, dann `snippingtool` eingeben:
-  - ![snippingtool-screenshot](./i/screenshot-machen1.png)
-* mit **IrfanView** (kann auch den Mauszeiger fotografieren):
+Es gibt viele Möglichkeiten einen screenshot (Bildschirmphoto) zu machen.
+* sehr rudimentär ist das in Windows eingebaute `snippingtool`; nicht zu empfehlen
+* auch Gimp kann das, allerdings ist Gimp komplex, und nicht zuletzt scheint diese Funktion etwas instabil zu sein: bei meinem Windows 7 stürzt Gimp dabei immer ab...
+* **IrfanView** ist hier wohl die beste Option, denn es kann viel, ist aber dennoch relativ einfach. Z.B. kann man damit auch den Mauszeiger mitphotografieren, etwa um eine bestimmte Benutzeraktion zu illustrieren.
+
+### Screenshot mit IrfanView ###
   1. `C` drücken oder `Optionen`|`Fotografieren/Screenshot`:
      - ![irfanview-screenshot a)](./i/screenshot-machen2a.png)
   2. Einstellungen für das Bildschirmfoto:
