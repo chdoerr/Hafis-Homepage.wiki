@@ -35,7 +35,7 @@ Pfeiltasten: ![Pfeiltasten](./i/Taste-Pfeiltasten.png)
   - z.B. Gimp, TortoiseGit-Diff: Fensterinhalt *horizontal* scrollen
   - z.B. Firefox: vorwärts/rückwärts in der History
 * `Strg` + Mausrad: Fensterinhalt zoomen (funktioniert im Browser und auch in Gimp)
-* `Strg`+`F`: Im Inhalt vom Browserfenster nach Text suchen
+* `Strg`+`F`: Im Inhalt vom Browserfenster nach Text suchen (geht auch in den meisten anderen Programmen)
 * `Pos1`: Im Browser zum Seitenanfang scrollen
 * `Ende`: Im Browser zum Seitenende scrollen
 * `Bild Auf`/`Bild Ab`: Im Browser seitenweise nach oben/unten scrollen
@@ -52,6 +52,13 @@ Pfeiltasten: ![Pfeiltasten](./i/Taste-Pfeiltasten.png)
 * `Strg`+`O`: Datei öffnen
 * `Strg`+`S`: Speichern
 * `Strg`+`N`: Neue Datei / neues Fenster
+
+* `Strg`+`G`: "Gehe zu", funktioniert in den meisten Texteditoren - aber auch in Word. Öffnet einen Dialog, in dem man eine Zeilennummer und/oder Seitenzahl eingeben kann.
+
+* **TotalCommander**
+  - `BSP` ("Backspace"): eine Verzeichnisebene nach oben
+  - `Tab`: wechselt Fokus zwischen rechter und linker Seite
+  - `Strg`+`U`: vertauscht rechte und linke Seite
 
 * `Alt`+`Tab`: Zum nächsten Fenster wechseln
 * `Shift`+`Alt`+`Tab`: zum vorherigen Fenster wechseln
