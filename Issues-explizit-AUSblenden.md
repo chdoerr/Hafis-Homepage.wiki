@@ -1,4 +1,4 @@
-Aus [#24](https://github.com/meisl/hafis/issues/24)
+Aus [#24](https://github.com/chdoerr/Hafis-Homepage/issues/24)
 
 ### Die Liste mit Issues kann unübersichtlich lang sein -> filtern!
 * Im Beispiel unten sind 18 Issues offen. Das ist schon fast zuviel, um
