@@ -4,6 +4,7 @@
   - TODO: Was ist der Windows-Explorer?
   - [Was ist ein Dateidialog?](./Was-ist-ein-Dateidialog%3F)
   - [Screenshots (Bildschirmphotos) machen](./Screenshots-(Bildschirmphotos)-machen)
+  - [Wie mache ich eine .zip-Datei?](./Wie-mache-ich-eine-.zip-Datei%3F)
   - TODO: Bits, Bytes & Kilo/Mega/Giga - wie man Information "wiegt"
   - TODO: Reinen Text aus Word in `.txt`-Datei speichern
   - TODO: Seitenränder in Word
